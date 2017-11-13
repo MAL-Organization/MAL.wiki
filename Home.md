@@ -1,3 +1,3 @@
 Welcome to the MAL wiki!
 
-Code Documentation: http://oallaire.github.io/MAL/
+Code Documentation: http://mal-organization.github.io/MAL/
